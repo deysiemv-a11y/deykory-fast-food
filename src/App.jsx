@@ -206,7 +206,7 @@ const buildWhatsAppMessage = () => {
   }
 
   lines.push(
-    `💳 *Método de pago:* ${paymentMethod === 'yape' ? `Yape (${yapeNumber})` : 'Efectivo contra entrega'}`
+    `💳 *Método de pago:* ${paymentMethod === 'yape/plin' ? `Yape/Plin (${yapeNumber})` : 'Efectivo contra entrega'}`
   );
 
   lines.push('----------------------------------');
