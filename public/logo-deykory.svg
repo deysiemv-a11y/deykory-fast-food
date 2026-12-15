@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="20" y1="20" x2="220" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#242120"/>
+      <stop offset="100%" stop-color="#111111"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="240" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="50%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="redGrad" x1="40" y1="40" x2="200" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF3B4E"/>
+      <stop offset="100%" stop-color="#B91523"/>
+    </linearGradient>
+  </defs>
+  <circle cx="120" cy="120" r="112" fill="url(#bgGrad)" stroke="url(#goldGrad)" stroke-width="6"/>
+  <circle cx="120" cy="120" r="98" stroke="#E11D2E" stroke-width="2" stroke-dasharray="6 4"/>
+  <!-- Destellos -->
+  <path d="M52 54L56 64L66 68L56 72L52 82L48 72L38 68L48 64L52 54Z" fill="#F59E0B"/>
+  <path d="M188 48L191 55L198 58L191 61L188 68L185 61L178 58L185 55L188 48Z" fill="#FFF8EE"/>
+  <!-- Corona urbana -->
+  <path d="M84 68L98 52L120 66L142 52L156 68H84Z" fill="url(#goldGrad)"/>
+  <!-- Pan superior -->
+  <path d="M66 108C66 84 90 72 120 72C150 72 174 84 174 108H66Z" fill="#F59E0B"/>
+  <ellipse cx="98" cy="87" rx="4" ry="2.2" transform="rotate(-15 98 87)" fill="#FFF8EE"/>
+  <ellipse cx="122" cy="83" rx="4" ry="2.2" fill="#FFF8EE"/>
+  <ellipse cx="144" cy="89" rx="4" ry="2.2" transform="rotate(15 144 89)" fill="#FFF8EE"/>
+  <!-- Lechuga y queso -->
+  <path d="M60 114C68 109 76 119 84 114C92 109 100 119 108 114C116 109 124 119 132 114C140 109 148 119 156 114C164 109 172 119 180 114" stroke="#22C55E" stroke-width="6" stroke-linecap="round"/>
+  <polygon points="74,117 166,117 148,131 120,122 92,131" fill="#FACC15"/>
+  <!-- Carne -->
+  <rect x="64" y="124" width="112" height="16" rx="8" fill="#5C2D16"/>
+  <!-- Pan inferior -->
+  <path d="M68 144H172C172 155 162 162 148 162H92C78 162 68 155 68 144Z" fill="#D97706"/>
+  <!-- Banner DEYKORY -->
+  <rect x="34" y="156" width="172" height="34" rx="10" fill="url(#redGrad)" stroke="#FFF8EE" stroke-width="2.5"/>
+  <text x="120" y="179" text-anchor="middle" fill="#FFF8EE" font-family="Inter, Arial, sans-serif" font-weight="900" font-size="22" letter-spacing="2">DEYKORY</text>
+  <text x="120" y="205" text-anchor="middle" fill="#F59E0B" font-family="Inter, Arial, sans-serif" font-weight="800" font-size="11" letter-spacing="3">FAST FOOD</text>
+</svg>
