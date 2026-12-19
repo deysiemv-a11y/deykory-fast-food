@@ -26,28 +26,28 @@ const MENU_ITEMS = [
     id: 'hamburguesa-pollo',
     name: 'Hamburguesa de Pollo',
     description: 'Filete de pollo jugoso a la plancha, lechuga fresca, papas al hilo y cremas especiales.',
-    price: 5.0,
+    price: 5.50,
     type: 'pollo',
   },
   {
     id: 'hamburguesa-carne',
     name: 'Hamburguesa de Carne',
     description: 'Carne sazonada al estilo urbano, queso fundido, vegetales frescos y salsas de la casa.',
-    price: 5.0,
+    price: 5.50,
     type: 'carne',
   },
   {
     id: 'hamburguesa-huevo',
     name: 'Hamburguesa con Huevo',
     description: 'Hamburguesa clásica coronada con huevo frito dorado, papas al hilo y cremas.',
-    price: 5.0,
+    price: 4.50,
     type: 'huevo',
   },
   {
     id: 'hamburguesa-hotdog',
     name: 'Hamburguesa con Hot Dog',
     description: 'Combinación doble de carne y hot dog dorado a la plancha con todas las cremas.',
-    price: 5.0,
+    price: 4.50,
     type: 'hotdog',
   },
   {
@@ -141,7 +141,7 @@ export default function App() {
     const newErrors = {};
 
     if (totalItems === 0) {
-      newErrors.cart = 'Agrega al menos un producto de S/ 5.00 a tu pedido.';
+      newErrors.cart = 'Agrega al menos un producto a tu pedido.';
     }
     if (!formData.nombres.trim()) {
       newErrors.nombres = 'Ingresa tus nombres.';
@@ -255,7 +255,7 @@ return lines.join('\n');
                 </span>
               </div>
               <p className="text-xs text-[#F59E0B] font-medium">
-                Todo el menú a S/ 5.00 • Delivery gratis en salón
+                Todo el menú desde S/ 4.50 a S/ 5.50 • Delivery gratis en salón
               </p>
             </div>
           </div>
@@ -286,7 +286,7 @@ return lines.join('\n');
           <div className="space-y-3">
             <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#F59E0B]/15 border border-[#F59E0B]/40 text-[#F59E0B] text-xs font-bold">
               <Sparkles className="w-3.5 h-3.5" />
-              <span>PRECIO ÚNICO UNIVERSITARIO • S/ 5.00</span>
+              <span>PRECIOS UNIVERSITARIOS  • S/ 4.50 a S/ 5.50</span>
             </div>
 
             <h1 className="text-2xl sm:text-4xl font-black tracking-tight text-[#FFF8EE] leading-tight">
@@ -294,9 +294,10 @@ return lines.join('\n');
             </h1>
 
             <p className="text-sm text-[#FFF8EE]/75 max-w-xl">
-              Elige tus hamburguesas favoritas o salchipapa clásica a{' '}
-              <strong className="text-[#F59E0B]">S/ 5.00</strong>. Entrega gratuita en tu piso y
-              salón o recojo rápido en puesto.
+              Elige tus hamburguesas favoritas o salchipapa clásica con precios
+              desde{' '}
+              <strong className="text-[#F59E0B]">S/ 4.50 hasta S/ 5.50</strong>.
+              Entrega gratuita en tu piso y salón o recojo rápido en puesto.
             </p>
 
             <div className="flex flex-wrap items-center justify-center sm:justify-start gap-2 pt-1 text-xs font-semibold">
@@ -319,11 +320,11 @@ return lines.join('\n');
             <div>
               <h2 className="text-xl font-black text-[#FFF8EE]">Menú Deykory</h2>
               <p className="text-xs text-[#FFF8EE]/65">
-                Todos nuestros productos tienen precio único de S/ 5.00
+                Todos nuestros productos tienen precio de S/ 4.50 a S/ 5.50
               </p>
             </div>
             <span className="px-3 py-1 rounded-full bg-[#E11D2E]/15 border border-[#E11D2E]/40 text-[#E11D2E] text-xs font-extrabold">
-              5 opciones • S/ 5.00 c/u
+              5 opciones • S/ 4.50 a S/ 5.50 c/u
             </span>
           </div>
 
